@@ -1,0 +1,22 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../789"
+		},
+		{
+			"path": "../dashboard"
+		},
+		{
+			"path": "../img"
+		},
+		{
+			"path": "../webalizer"
+		},
+		{
+			"path": "../xampp"
+		}
+	]
+}

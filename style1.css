@@ -1,0 +1,119 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+header{
+    height: 500px;
+    width: 100%;
+    background-color: rgb(204, 50, 173);
+}
+body{
+    overflow-x: hidden;
+}
+
+.row1{
+    height: 25px;
+    width: 100%;
+    background-color:#215336;
+}
+.text1{
+width:34%;
+height:25px;
+float: left;
+color: hsl(0, 10%, 94%);
+left: 10px;
+top: 5px;
+font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+position: relative;
+
+}
+.text2{
+    width:33%;
+    bottom: 20%;
+    position: relative;
+     float: left;
+    left: 10%;
+    top: 5px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: hsl(0, 10%, 94%);
+}
+.text3{
+    width:33%;
+    float: right;
+    left: 50px;
+    top: 5px;
+    position: relative;
+    color:  hsl(0, 10%, 94%);
+   
+}
+.row2{
+    height: 75px;
+    width: 100%;
+    background-color:rgb(255, 236, 236);
+     
+}
+.col1{
+    height: 75px;
+    width:10%;
+    float: left; 
+}
+.col1 img{
+    height: 75px;
+    width: 100%;
+}
+.col2{
+    height: 75px;
+    width: 30%;
+    float:left;
+}
+.col2 h1{
+    color: #215336;
+   left: 20px;
+    top:15px;
+    position: relative;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.col3{
+    height: 75px;
+    width: 60%;
+    float: left;
+}
+ol li {
+    height: 75px;
+    width: 60%;
+    display: inline;
+}
+ol li a{
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 25px;
+    padding: 10px;
+    top:15px;
+    left: 10%;
+    color: #215336;;
+    text-decoration: none;
+    position: relative;
+    
+}
+ol li a:hover{
+    color:rgb(129, 202, 189);
+    padding: 10px;
+}
+button{
+    margin-right: 10px;
+    color: rgb(252, 252, 247);
+    background-color:#215336;
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: none;
+    font-size: 20px;
+    float: right;
+    bottom: 20px;
+right:20px;
+    position: relative;
+}
+
+button:hover{
+    color:rgb(241, 245, 241);
+    background-color: rgb(129, 202, 189);
+    
+}
